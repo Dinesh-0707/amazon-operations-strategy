@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+~$*
+.venv/
+node_modules/
+*.tmp
+*.log
+# local review copies and publishing notes
+02_report/Milestone*_Review.*
+PUBLISH_CHECKLIST.md

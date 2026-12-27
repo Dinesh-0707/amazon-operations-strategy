@@ -1,0 +1,705 @@
+{
+ "F": {
+  "F01": 716924,
+  "F02": 637959,
+  "F03": 128725,
+  "F04": 107556,
+  "F05": 356414,
+  "F06": 109074,
+  "F07": 98505,
+  "F08": 102700,
+  "F09": 95800,
+  "F10": 38325,
+  "F11": 34214,
+  "F12": 42632,
+  "F13": 3300,
+  "F14": 5800,
+  "F15": 1576000,
+  "F16": 23370,
+  "F17": 25384,
+  "F18": 31492,
+  "F19": 25709,
+  "F20": 27873,
+  "F21": 28295,
+  "F22": 0.06,
+  "F23": 0.08,
+  "F24": 0.1,
+  "F25": 0.14,
+  "F26": 0.19,
+  "F27": 0.11,
+  "F28": 0.12,
+  "F29": 0.11,
+  "F30": 0.12,
+  "F31": 0.15,
+  "F32": 0.17,
+  "F33": 0.12,
+  "F34": 0.61,
+  "F35": 0.08,
+  "F36": 1500000000.0,
+  "F37": 0.45,
+  "F38": 8,
+  "F39": 85,
+  "F40": 90000,
+  "F41": 1000000,
+  "F42": 4000,
+  "F43": 300,
+  "F44": 80.85,
+  "F45": 69.55,
+  "F46": 10.87,
+  "F47": 9.61,
+  "F48": 4.01,
+  "F49": 3.73,
+  "F50": -0.07,
+  "F51": 52700,
+  "F52": 2400000000.0,
+  "F53": 0.11,
+  "F54": 0.62,
+  "F55": 706413,
+  "F56": 535395,
+  "F57": 58851,
+  "F58": 56435,
+  "F59": 192,
+  "F60": 1309085,
+  "F61": 1158819,
+  "F62": 88176,
+  "F63": 70426,
+  "F64": 37.8,
+  "F65": 31.5,
+  "F66": 1023670,
+  "F67": 78520,
+  "F68": 53588,
+  "F69": 82,
+  "F70": 83,
+  "F71": 77,
+  "F72": 75,
+  "F73": 0.193,
+  "F74": 0.09,
+  "F75": 0.035,
+  "F76": 0.3,
+  "F77": 0.15,
+  "F78": 0.12,
+  "F79": 10000,
+  "F80": 0.8,
+  "F81": 0.25,
+  "F82": 0.25,
+  "F83": 200000000.0,
+  "F84": 11,
+  "F85": 100,
+  "F86": 84
+ },
+ "fail": [
+  [
+   "B01",
+   "Stock placed in the wrong region or tier",
+   48,
+   0.71065
+  ],
+  [
+   "B06",
+   "Injury from repetitive high-pace work",
+   45,
+   0.5929
+  ],
+  [
+   "B03",
+   "Micro-site lacks an item in the basket",
+   36,
+   0.4497
+  ],
+  [
+   "B12",
+   "Severe weather closes sites or routes",
+   36,
+   0.4444
+  ],
+  [
+   "B09",
+   "Delivery labour dispute or employment ruling",
+   36,
+   0.4433
+  ],
+  [
+   "B07",
+   "Faster promises raise avoidable returns",
+   36,
+   0.44295
+  ],
+  [
+   "B05",
+   "Peak-season capacity or staffing shortfall",
+   32,
+   0.3673
+  ],
+  [
+   "B02",
+   "One order filled from several sites",
+   32,
+   0.367
+  ],
+  [
+   "B04",
+   "Late or non-compliant inbound stock",
+   27,
+   0.2352
+  ],
+  [
+   "B14",
+   "Trade measures disrupt imported supply",
+   27,
+   0.23105
+  ],
+  [
+   "B08",
+   "Returned stock waits too long for a decision",
+   27,
+   0.2283
+  ],
+  [
+   "B13",
+   "Automation or system failure at a large site",
+   24,
+   0.1922
+  ],
+  [
+   "B10",
+   "Low drop density on rural routes",
+   24,
+   0.189
+  ],
+  [
+   "B11",
+   "Fuel and line-haul price shock",
+   16,
+   0.10605
+  ]
+ ],
+ "options": [
+  [
+   "O1",
+   "Demand-based placement across tiers",
+   3.6,
+   0.5607
+  ],
+  [
+   "O2",
+   "Order consolidation and delivery-day choice",
+   3.15,
+   0.4027
+  ],
+  [
+   "O8",
+   "Disruption playbooks",
+   2.85,
+   0.25575
+  ],
+  [
+   "O3",
+   "Tighter micro-site assortment",
+   2.85,
+   0.1365
+  ],
+  [
+   "O7",
+   "Ergonomics and peak labour planning",
+   2.75,
+   0.24025
+  ],
+  [
+   "O6",
+   "Gated robotics deployment",
+   2.75,
+   0.1759
+  ],
+  [
+   "O5",
+   "Supplier and seller inbound reliability",
+   2.75,
+   0.1007
+  ],
+  [
+   "O4",
+   "Returns prevention and faster disposition",
+   2.7,
+   0.1275
+  ]
+ ],
+ "sim": {
+  "10000": [
+   [
+    1,
+    7.850531457360899
+   ],
+   [
+    2,
+    7.988846195390406
+   ],
+   [
+    3,
+    8.394916870030057
+   ],
+   [
+    4,
+    8.704060754601617
+   ],
+   [
+    6,
+    9.759523020108931
+   ],
+   [
+    8,
+    10.618663584043611
+   ]
+  ],
+  "30000": [
+   [
+    1,
+    7.112875408662399
+   ],
+   [
+    2,
+    6.516066286028042
+   ],
+   [
+    3,
+    6.267141025089951
+   ],
+   [
+    4,
+    6.1153980587233026
+   ],
+   [
+    6,
+    6.583977162930515
+   ],
+   [
+    8,
+    6.99791075071148
+   ]
+  ],
+  "90000": [
+   [
+    1,
+    6.865935243338245
+   ],
+   [
+    2,
+    6.0236479148231705
+   ],
+   [
+    3,
+    5.529484976391451
+   ],
+   [
+    4,
+    5.132628839186107
+   ],
+   [
+    6,
+    5.111197253568151
+   ],
+   [
+    8,
+    5.064858204461041
+   ]
+  ]
+ },
+ "bc": {
+  "O1": {
+   "benefit": 3306900.0000000005,
+   "running": 1400000.0,
+   "oneoff": 2500000.0,
+   "npv": 1203113.2740560444,
+   "p10": -3002083.1658894112,
+   "p50": 643045.9409460155,
+   "p90": 5435995.628218166,
+   "loss": 0.4187
+  },
+  "O2": {
+   "benefit": 484537.4999999999,
+   "running": 200000.0,
+   "oneoff": 600000.0,
+   "npv": -37952.04678952671,
+   "p10": -1102309.3666510037,
+   "p50": -1365.194496308919,
+   "p90": 1474460.017820781,
+   "loss": 0.50075
+  },
+  "O7": {
+   "benefit": 279000.0,
+   "running": 500000.0,
+   "oneoff": 1200000.0,
+   "npv": -2335210.1570310025,
+   "p10": -3127453.7780814935,
+   "p50": -2421121.8346013417,
+   "p90": -1730038.1679112671,
+   "loss": 1.0
+  }
+ },
+ "be_split": 0.15926730693807842,
+ "limit": 0.0925196115764979,
+ "o2_after": -481003.9973052017,
+ "base": {
+  "orders_day": 30000,
+  "parcels_order": 1.3,
+  "cost_parcel": 4.0,
+  "marginal": 0.6,
+  "handle": 0.9,
+  "disc": 0.1,
+  "o1_split": 0.2,
+  "o1_dist": 0.02,
+  "o1_stock": 3000000.0,
+  "o1_hold": 0.2,
+  "o1_one": 2500000.0,
+  "o1_run": 800000.0,
+  "o2_take": 0.15,
+  "o2_saved": 0.15,
+  "o2_inc": 0.2,
+  "o2_one": 600000.0,
+  "o2_run": 200000.0,
+  "o7_staff": 900,
+  "o7_rate": 6,
+  "o7_case": 15000,
+  "o7_cut": 0.15,
+  "o7_leave": 0.05,
+  "o7_hire": 3500,
+  "o7_one": 1200000.0,
+  "o7_run": 500000.0
+ },
+ "ramp": [
+  0.1,
+  0.7,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "steps": [
+  [
+   1,
+   "Inbound receiving",
+   "Fulfilment site",
+   "Documented"
+  ],
+  [
+   2,
+   "Network placement",
+   "Planning systems",
+   "Assumed"
+  ],
+  [
+   3,
+   "Stow and storage",
+   "Fulfilment site",
+   "Documented"
+  ],
+  [
+   4,
+   "Order and delivery promise",
+   "Customer",
+   "Assumed"
+  ],
+  [
+   5,
+   "Pick, pack and label",
+   "Fulfilment site",
+   "Documented"
+  ],
+  [
+   6,
+   "Sort and dispatch",
+   "Fulfilment site",
+   "Documented"
+  ],
+  [
+   7,
+   "Line haul and last mile",
+   "Transport",
+   "Documented"
+  ],
+  [
+   8,
+   "Returns",
+   "Customer",
+   "Documented"
+  ]
+ ],
+ "roadmap": [
+  [
+   "0. Baseline",
+   0,
+   3,
+   "Measure parcels per order, home-area fill, forecast error, injury and turnover rates",
+   "Data can be trusted and enough orders are split to be worth fixing"
+  ],
+  [
+   "1. Pilot",
+   3,
+   9,
+   "Placement pilot in one category and catchment with a holdout; consolidation A/B test; ergonomics at one site",
+   "At least 16% of extra parcels removed (break-even) with no fall in availability"
+  ],
+  [
+   "2. Scale",
+   9,
+   18,
+   "Placement rules across the catchment; staffing and stock plan before peak; keep consolidation only if it pays",
+   "Run-rate benefit covers running cost after one peak season"
+  ],
+  [
+   "3. Extend",
+   18,
+   36,
+   "Next catchments; reassess automation and returns with new evidence",
+   "Each new catchment passes the same pilot test"
+  ]
+ ],
+ "workstreams": [
+  [
+   "Data baseline",
+   0,
+   3
+  ],
+  [
+   "Demand-based placement",
+   3,
+   36
+  ],
+  [
+   "Consolidation test",
+   4,
+   10
+  ],
+  [
+   "Ergonomics and peak plan",
+   3,
+   18
+  ],
+  [
+   "Disruption playbooks",
+   1,
+   8
+  ],
+  [
+   "Automation and returns review",
+   18,
+   24
+  ]
+ ],
+ "strategy": [
+  [
+   "Network design",
+   "Eight US regions; over 85 Same Day sites; micro-sites in 300+ places [F][X]",
+   "Add sites where order density pays for them, not to a coverage target"
+  ],
+  [
+   "Supplier relationships",
+   "Few long-term arrangements with most suppliers; sellers are 61% of paid units [F]",
+   "Score inbound reliability; second sources for critical items"
+  ],
+  [
+   "Inventory positioning",
+   "Inventory $38.3bn at end 2025; placement named as a shipping cost driver [F]",
+   "Set explicit rules for which items sit at which tier; review weekly"
+  ],
+  [
+   "Logistics capacity",
+   "Own network plus a limited number of shipping companies [F]",
+   "Plan peak capacity by area; keep a tested backup carrier"
+  ],
+  [
+   "Last-mile delivery",
+   "Delivery partners, carriers and rural expansion of over $4bn [F]",
+   "Raise drops per route through delivery-day choice; track the labour case"
+  ],
+  [
+   "Automation and robotics",
+   "Over one million robots; next-generation sites claim up to 25% faster processing [F]",
+   "Expand at gates: measured cost, injury rate and uptime against claims"
+  ],
+  [
+   "Sustainability and emissions",
+   "Emissions per shipped unit down 7%; transport emissions up 11.5% [F][A]",
+   "Report absolute transport emissions beside intensity; count parcels avoided"
+  ],
+  [
+   "Disruption management",
+   "Weather, fuel, trade and labour listed or seen in 2026 [F][X]",
+   "Four playbooks with named triggers and owners"
+  ]
+ ],
+ "kpis": [
+  [
+   "Cost",
+   "Parcels per order",
+   "Parcels shipped / orders",
+   "Lead",
+   "Weekly",
+   "Network planning",
+   "Remove 20% of extra parcels; stop below 16%"
+  ],
+  [
+   "Cost",
+   "Cost per delivered unit",
+   "Fulfilment and delivery cost / units delivered",
+   "Lag",
+   "Monthly",
+   "Finance",
+   "Below holdout area"
+  ],
+  [
+   "Cost",
+   "Days of inventory",
+   "Average stock / daily cost of goods",
+   "Lag",
+   "Monthly",
+   "Network planning",
+   "Within the pilot's stock budget"
+  ],
+  [
+   "Customer",
+   "Promise hit rate",
+   "Orders delivered by promised time / orders",
+   "Lag",
+   "Daily",
+   "Transport and last mile",
+   "No worse than baseline"
+  ],
+  [
+   "Customer",
+   "Click-to-door time, median and 90th percentile",
+   "Hours from order to delivery",
+   "Lag",
+   "Weekly",
+   "Fulfilment operations",
+   "No worse than holdout"
+  ],
+  [
+   "Customer",
+   "Consolidation take-up and conversion",
+   "Share choosing it; checkout completion",
+   "Lead",
+   "Weekly",
+   "Customer and checkout",
+   "Take-up 15%; conversion unchanged"
+  ],
+  [
+   "Resilience",
+   "In-stock rate at local site",
+   "Items available locally / items demanded",
+   "Lead",
+   "Daily",
+   "Network planning",
+   "No fall during pilot"
+  ],
+  [
+   "Resilience",
+   "Forecast error",
+   "Weighted absolute error by item and area",
+   "Lead",
+   "Weekly",
+   "Network planning",
+   "Improve on baseline"
+  ],
+  [
+   "Resilience",
+   "Time to recover",
+   "Hours from disruption to normal promise",
+   "Lag",
+   "Per event",
+   "Fulfilment operations",
+   "Set after first two events"
+  ],
+  [
+   "People and planet",
+   "Recordable injury rate",
+   "Cases per 100 full-time staff",
+   "Lag",
+   "Monthly",
+   "Health and safety, HR",
+   "Falling; never traded for throughput"
+  ],
+  [
+   "People and planet",
+   "Staff turnover",
+   "Leavers / average headcount",
+   "Lag",
+   "Monthly",
+   "Health and safety, HR",
+   "5 points below baseline"
+  ],
+  [
+   "People and planet",
+   "Emissions per delivered parcel",
+   "Transport CO2e / parcels",
+   "Lag",
+   "Quarterly",
+   "Transport and last mile",
+   "Falling in total, not only per parcel"
+  ]
+ ],
+ "risks": [
+  [
+   "Throughput pressure raises injuries",
+   3,
+   5,
+   "Health and safety, HR",
+   "Injury rate is a gate condition",
+   "Injury rate rises in pilot site"
+  ],
+  [
+   "Forecast error moves stock the wrong way",
+   3,
+   4,
+   "Network planning",
+   "Pilot one category; weekly review",
+   "In-stock rate falls two weeks running"
+  ],
+  [
+   "Peak season swamps the pilot",
+   4,
+   3,
+   "Fulfilment operations",
+   "Freeze changes before peak; compare with holdout",
+   "Pilot window overlaps November or December"
+  ],
+  [
+   "Benefits cannot be attributed",
+   3,
+   4,
+   "Finance",
+   "Holdout areas agreed before launch",
+   "No difference measurable at gate"
+  ],
+  [
+   "Extra stock ties up cash and space",
+   3,
+   3,
+   "Finance",
+   "Stock budget fixed before the pilot",
+   "Days of inventory above budget"
+  ],
+  [
+   "Customers reject slower options",
+   3,
+   3,
+   "Customer and checkout",
+   "A/B test; keep the fast option visible",
+   "Checkout conversion falls"
+  ],
+  [
+   "Staff or delivery partners resist change",
+   3,
+   3,
+   "Health and safety, HR",
+   "Involve them in design; publish the measures",
+   "Turnover or grievances rise"
+  ],
+  [
+   "Delivery employment ruling changes cost",
+   2,
+   4,
+   "Transport and last mile",
+   "Scenario the cost; monitor the case",
+   "Ruling against Amazon in the Region 13 case"
+  ]
+ ]
+}
